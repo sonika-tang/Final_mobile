@@ -52,12 +52,11 @@ class MyApp extends StatelessWidget {
         type: RestaurantType.streetfood,
       ),
 
-       Restaurant(
+      Restaurant(
         name: 'Ronano the Besto',
         address: 'CADT, Phnom Penh',
         type: RestaurantType.khmer,
       ),
-       
     ];
     return result;
   }
